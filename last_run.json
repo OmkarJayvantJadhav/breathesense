@@ -1,9 +1,9 @@
 {
-  "last_rollup_utc": "2026-12-16T10:28:23+00:00",
-  "rollup_ist_date": "2026-12-15",
-  "cities_with_data": 88,
-  "hourly_rows": 249358,
-  "latest_reading_utc": "2026-12-16T05:30:00+00:00",
+  "last_rollup_utc": "2026-12-17T02:17:33+00:00",
+  "rollup_ist_date": "2026-12-16",
+  "cities_with_data": 51,
+  "hourly_rows": 250493,
+  "latest_reading_utc": "2026-12-16T16:30:00+00:00",
   "active_locations": 475,
   "db_size_mb": 119.3
 }
